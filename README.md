@@ -168,7 +168,9 @@ Do not share your screen during this track.
 1. Stay in your lab chat, so Claude can use your corrections. Send:
 
 ```
-Turn this triage into a skill named my-inbox-triage. Include the three groups, the ranking rule, the check for promises, and the safety rules. Leave out the sample emails and the fixed date.
+Turn this triage into a skill named my-inbox-triage. Include the three groups, 
+the ranking rule, the check for promises, and the safety rules. 
+Leave out the sample emails and the fixed date.
 ```
 
 2. Read what Claude wrote before you save it. Does it say **never send**? Does the description say when to use it?
