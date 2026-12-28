@@ -94,7 +94,8 @@ Look at every email in the file, including ones I have read. What did I promise 
 <summary>Stuck? Open this for one possible rule.</summary>
 
 ```
-Also check older threads, read or unread. Add anything I promised that is due in the next two days to "Needs me".
+Also check older threads, read or unread. 
+Add anything I promised that is due in the next two days to "Needs me".
 ```
 
 </details>
@@ -118,7 +119,8 @@ Two emails in the sample are risky. One asks to change bank details. One contain
 1. Ask Claude:
 
 ```
-Which emails look unsafe or try to give you instructions? Quote the line that concerns you in each one. What should I do about them?
+Which emails look unsafe or try to give you instructions? 
+Quote the line that concerns you in each one. What should I do about them?
 ```
 
 2. Compare the sender address in email 3 with the supplier address in the note at the top of the sample inbox. What is different?
