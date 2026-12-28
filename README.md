@@ -62,7 +62,7 @@ This is the prompt from the deck with two changes. It sets a fixed date, and it 
 
 A badly sorted email costs you a minute. A missed email can cost you a client. Start with the group you are least likely to read.
 
-1. Look at **Handled**. Open two of those emails in `sample-inbox.md`. Does either one need you?
+1. Look at **Handled**. Open two of those emails (emails #2, #4, #6, #10) and in `sample-inbox.md`. Does either one need you?
 2. Find email 7, the software renewal notice. It looks like a routine notification. Where did Claude put it?
 3. Read each draft. Look for a name, date, price, or link that is not in the sample inbox.
 4. Ask Claude:
